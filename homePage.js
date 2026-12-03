@@ -76,11 +76,11 @@ const carousel1 = document.createElement('div');
 carousel1.className = 'carousel';
 
 const imageData1 = [
+  { src: 'door.jpg'},
+  { src: 'entrance.jpg'},
   { src: 'RoyAtFarm.jpg', id: 'roy-farm'},
   { src: 'Tree.jpg', id: 'tree' },
   { src: 'RoyWithBigTree.jpg', id: 'BigTree' },
-  { src: 'BigTree.jpg'},
-  { src: 'TreeTrees.jpg'},
   { src: 'WideTree.jpg'}
 ];
 
@@ -156,9 +156,12 @@ carousel2.className = 'carousel';
 
 // Create and add images to second carousel
 const imageData2 = [
+  { src: 'reindeerParking.jpg'},
   { src: 'Ornaments.jpg', id: 'ornaments'},
   { src: 'WreathWithCandle.jpg', id: 'wreath-candle'},
-  { src: 'Wreath.jpg', id: 'wreath'}
+  { src: 'Wreath.jpg', id: 'wreath'},
+  { src: 'BigTree.jpg'},
+  { src: 'TreeTrees.jpg'}
 ];
 
 const carousel2Images = [];
